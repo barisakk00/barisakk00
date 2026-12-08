@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Barış Ak
+# 👋 Hi, I'm Barış AK
 
 Artificial Intelligence and Data Engineering student at Istanbul University, interested in reliable machine learning and practical software engineering.
 
